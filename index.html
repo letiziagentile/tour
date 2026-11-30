@@ -33,7 +33,7 @@ header .name{font-weight:700;letter-spacing:.01em}
 h1{font-size:clamp(28px,6vw,42px);line-height:1.12;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
 .lede{color:var(--soft);font-size:clamp(15px,2.4vw,17px);margin:0 0 22px;max-width:62ch}
 .player{background:#000;border-radius:14px;overflow:hidden;box-shadow:0 10px 40px rgba(27,45,79,.16);
-     margin:0 auto;display:flex;justify-content:center}
+     margin:0 auto;display:flex;justify-content:center;max-width:520px}
 video{display:block;width:100%;height:auto;max-height:76vh;background:#000;object-fit:contain}
 .meta{color:var(--soft);font-size:13px;margin:10px 0 0;text-align:center}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 10px}
@@ -50,7 +50,7 @@ hr{border:0;border-top:1px solid var(--rule);margin:34px 0 24px}
 .contact a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--rule)}
 .contact span{color:var(--soft)}
 footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
-@media (min-width:860px){ .player{max-width:820px} video{width:auto;max-width:100%} }
+@media (min-width:860px){ .player{max-width:900px} video{width:100%;max-height:none} }
 </style>
 </head>
 <body>
@@ -64,16 +64,16 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
   <p class="eyebrow">Visita guidata</p>
   <h1>Tre minuti dentro le masterclass.</h1>
   <p class="lede">Come è fatta un'unità, come si esercitano i partecipanti e che cosa vede
-  l'ufficio HR nell'area Learning &amp; Development. Senza voce: si guarda anche in silenzio.</p>
+  l'ufficio HR nell'area Learning &amp; Development.</p>
 
   <div class="player" id="player">
     <video id="v" controls playsinline preload="none" poster="poster.jpg"></video>
   </div>
-  <p class="meta" id="meta">3 minuti e 34 · con musica</p>
+  <p class="meta" id="meta">3 minuti e 34</p>
 
   <div class="cta">
-    <a class="btn" href="https://thespeaktechnique.eu/contatti/">Fissiamo un incontro</a>
-    <a class="btn ghost" href="https://thespeaktechnique.eu/">Vai al sito</a>
+    <a class="btn" href="https://thespeaktechnique.com/contatti/">Fissiamo un incontro</a>
+    <a class="btn ghost" href="https://thespeaktechnique.com/">Vai al sito</a>
   </div>
 
   <hr>
@@ -92,7 +92,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
     <a href="tel:+393480404962">+39 348 040 4962</a> <span>·</span>
     <a href="mailto:liz@thespeaktechnique.com">liz@thespeaktechnique.com</a><br>
     <a href="https://www.linkedin.com/in/letizia-gentile">linkedin.com/in/letizia-gentile</a> <span>·</span>
-    <a href="https://thespeaktechnique.eu">thespeaktechnique.eu</a>
+    <a href="https://thespeaktechnique.com">thespeaktechnique.com</a>
   </div>
 
   <footer>© 2026 The Speak Technique · Letizia Gentile</footer>
