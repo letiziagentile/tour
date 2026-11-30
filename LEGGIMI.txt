@@ -1,0 +1,39 @@
+PAGINA VISITA GUIDATA — come metterla online
+=============================================
+
+Questa cartella è un sito completo. Nessun plugin, nessun server.
+
+1. Su GitHub crea un repository nuovo, pubblico, chiamato per esempio
+   "tour". Carica TUTTI i file di questa cartella (trascinali nella
+   pagina "uploading an existing file").
+
+2. Nel repository: Settings > Pages > Source: "Deploy from a branch",
+   branch "main", cartella "/ (root)". Salva.
+
+3. Sempre in Settings > Pages, alla voce "Custom domain" scrivi:
+   tour.thespeaktechnique.eu   e salva. (Il file CNAME in questa
+   cartella fa già metà del lavoro.)
+
+4. Dal pannello dove gestisci il dominio thespeaktechnique.eu, aggiungi
+   un record:
+      tipo:  CNAME
+      nome:  tour
+      valore: <tuo-utente-github>.github.io
+   Attendi da 10 minuti a un'ora.
+
+5. Torna su Settings > Pages e spunta "Enforce HTTPS".
+
+Fatto: il link è https://tour.thespeaktechnique.eu
+
+COSA FA LA PAGINA
+- Su telefono carica tour-mobile.mp4 (formato 4:5).
+- Su computer carica tour-desktop.mp4.
+- Carica solo il file che serve, non tutti e due.
+
+OGGI i due file sono identici (la versione 4:5, che si legge bene anche
+da computer). Quando il montaggio orizzontale sarà aggiornato, basta
+sostituire tour-desktop.mp4 con lo stesso nome: nient'altro da toccare.
+
+PER AGGIORNARE IL VIDEO IN FUTURO
+Sostituisci il file mp4 con uno dello stesso nome e ricaricalo su GitHub.
+Il link resta identico, anche dentro il PDF già mandato ai clienti.
