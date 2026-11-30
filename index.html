@@ -50,7 +50,15 @@ hr{border:0;border-top:1px solid var(--rule);margin:34px 0 24px}
 .contact a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--rule)}
 .contact span{color:var(--soft)}
 footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
-@media (min-width:860px){ .player{max-width:900px} video{width:100%;max-height:none} }
+@media (min-width:860px){
+  /* il film esce dalla colonna di testo e prende quasi tutto lo schermo */
+  .player{position:relative;left:50%;transform:translateX(-50%);
+          /* largo, ma mai piu' alto dello schermo */
+          width:min(1500px, 94vw, calc(68vh * 16 / 9));
+          max-width:none;border-radius:16px}
+  video{width:100%;height:100%;max-height:none;object-fit:contain}
+  .meta{margin-top:14px}
+}
 </style>
 </head>
 <body>
@@ -72,7 +80,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
   <p class="meta" id="meta">3 minuti e 34</p>
 
   <div class="cta">
-    <a class="btn" href="https://thespeaktechnique.com/contatti/">Fissiamo un incontro</a>
+    <a class="btn" href="https://thespeaktechnique.com/#contact">Fissiamo un incontro</a>
     <a class="btn ghost" href="https://thespeaktechnique.com/">Vai al sito</a>
   </div>
 
@@ -102,7 +110,10 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
   // pick the shape that fits the screen, and load only that file
   var v = document.getElementById('v');
   var wide = window.matchMedia('(min-width: 860px)').matches;
-  v.src = wide ? 'tour-desktop.mp4' : 'tour-mobile.mp4';
+  v.src    = wide ? 'tour-desktop.mp4'   : 'tour-mobile.mp4';
+  v.poster = wide ? 'poster-desktop.jpg' : 'poster.jpg';
+  // la scatola nera prende la forma del film, cosi' niente bande
+  document.getElementById('player').style.aspectRatio = wide ? '16 / 9' : '4 / 5';
 </script>
 </body>
 </html>
