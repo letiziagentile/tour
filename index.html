@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Speak Technique — Visita guidata</title>
-<meta name="description" content="Tre minuti dentro le masterclass di Business e Social English e nell'area L&amp;D riservata alle Risorse Umane.">
-<meta property="og:title" content="The Speak Technique — Visita guidata">
-<meta property="og:description" content="Tre minuti dentro le masterclass e nell'area L&amp;D.">
+<title>The Speak Technique — Come funziona la piattaforma</title>
+<meta name="description" content="Com'è costruita un'unità, come si svolgono le esercitazioni e cosa monitora l'ufficio HR.">
+<meta property="og:title" content="The Speak Technique — Come funziona la piattaforma">
+<meta property="og:description" content="Com'è costruita un'unità, come si svolgono le esercitazioni e cosa monitora l'ufficio HR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -39,6 +39,7 @@ video{display:block;width:100%;height:auto;max-height:76vh;background:#000;objec
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 10px}
 .btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;
      padding:14px 22px;border-radius:999px;font-size:15px}
+.cta-line{align-self:center;font-weight:600;font-size:16px;color:var(--navy)}
 .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--rule)}
 hr{border:0;border-top:1px solid var(--rule);margin:34px 0 24px}
 .who{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
@@ -62,13 +63,10 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
 .bigplay-circle::after{content:"";position:absolute;top:50%;left:56%;
   transform:translate(-50%,-50%);border-style:solid;
   border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff}
-.bigplay-label{font-size:14px;font-weight:600;letter-spacing:.01em;
-  background:rgba(27,45,79,.8);padding:7px 15px;border-radius:999px}
 @media (max-width:700px){
   .bigplay-circle{width:66px;height:66px}
   .bigplay-circle::after{border-width:12px 0 12px 20px}
-  .bigplay-label{font-size:12.5px}
-}
+  }
 
 @media (min-width:860px){
   /* il film esce dalla colonna di testo e prende quasi tutto lo schermo */
@@ -89,22 +87,20 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:12.5px}
     <img src="logo.png" alt="The Speak Technique">
   </header>
 
-  <p class="eyebrow">Visita guidata</p>
-  <h1>Tre minuti dentro le masterclass.</h1>
-  <p class="lede">Come è fatta un'unità, come si esercitano i partecipanti e che cosa vede
-  l'ufficio HR nell'area Learning &amp; Development.</p>
+  <p class="eyebrow">Masterclass</p>
+  <h1>Come funziona la piattaforma</h1>
+  <p class="lede">Com'è costruita un'unità, come si svolgono le esercitazioni
+  e cosa monitora l'ufficio HR.</p>
 
   <div class="player" id="player">
     <video id="v" controls playsinline preload="none" poster="poster.jpg"></video>
     <button class="bigplay" id="bigplay" type="button">
       <span class="bigplay-circle"></span>
-      <span class="bigplay-label">Guarda a schermo intero</span>
     </button>
   </div>
-  <p class="meta" id="meta">3 minuti e 34</p>
 
   <div class="cta">
-    <a class="btn" href="https://thespeaktechnique.com/#contact">Fissiamo un incontro</a>
+    <span class="cta-line">Organizziamo un incontro.</span>
     <a class="btn ghost" href="https://thespeaktechnique.com/">Vai al sito</a>
   </div>
 
